@@ -1,0 +1,16 @@
+{
+  "name": "Arabic letter quest",
+  "short_name": "Letter quest",
+  "description": "Arabic letter review game for students",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF3E4",
+  "theme_color": "#2A7F7A",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
